@@ -1,0 +1,33 @@
+:root{
+    --cor-de-fundo:var(#e8fccf); 
+    --cor-do-texto:var(#134611);
+
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color:#e8fccf;
+    color:#134611;
+}
+
+header {
+    background-color:#134611;
+    color: white;
+    text-align: center;
+
+}
+main{
+    margin-top: 5 rem;
+    margin-left: 2.5rem;
+}
+footer{
+   background-color: #b3d89c;
+}
+
+img {
+  height: auto; /* Mantém a proporção original da imagem */
+  border-radius: 10px 10px 10px 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%; 
+}
